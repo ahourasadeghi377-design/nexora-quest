@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#070b18">
+<title>NEXORA QUEST</title>
+<style>
+:root{--bg:#070b18;--panel:#111a30;--line:#2b3d60;--cyan:#5cf5e8;--purple:#a98bff;--pink:#ff68c4;--gold:#ffd36b;--white:#f4f7ff;--muted:#a9b8d2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#293c70 0,transparent 48%),var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif;line-height:1.6}button{font:inherit;cursor:pointer;touch-action:manipulation}.wrap{width:min(960px,94%);margin:auto}.top{position:sticky;top:0;z-index:5;background:#070b18ed;border-bottom:1px solid #ffffff18;backdrop-filter:blur(12px)}.topin{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:8px}.logo{font-size:23px;font-weight:1000;letter-spacing:2px;color:var(--cyan)}.stats{display:flex;gap:6px;flex-wrap:wrap}.chip{background:#121d31;border:1px solid var(--line);border-radius:11px;padding:4px 9px;font-size:12px}.chip b{color:var(--gold)}main{padding-bottom:35px}.screen{display:none;padding:22px 0 40px}.screen.active{display:block}.hero{padding:28px 0;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:18px}.tag{color:var(--cyan);font-size:12px;font-weight:bold;letter-spacing:1px}.hero h1{font-size:clamp(34px,7vw,62px);line-height:1.2;margin:8px 0}.grad{background:linear-gradient(90deg,var(--cyan),var(--purple),var(--pink));background-clip:text;color:transparent}.muted{color:var(--muted)}.planet{width:160px;height:160px;border-radius:50%;margin:auto;background:radial-gradient(circle at 30% 25%,#eaffff,#5cf5e8 5%,#5456a8 36%,#101833 70%);box-shadow:0 0 55px #5cf5e855;position:relative}.planet:after{content:"";position:absolute;inset:30% -25%;border:3px solid #b89affaa;border-radius:50%;transform:rotate(-25deg)}.btn{border:0;border-radius:12px;padding:11px 16px;background:linear-gradient(100deg,var(--cyan),#a5a9ff);color:#07101c;font-weight:bold}.btn.alt{background:#1d2b46;color:var(--white);border:1px solid var(--line)}.btn.pink{background:linear-gradient(100deg,var(--pink),var(--purple));color:#160b22}.btn:disabled{opacity:.45}.actions{display:flex;gap:9px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{background:linear-gradient(145deg,#17243d,#101729);border:1px solid var(--line);border-radius:17px;padding:16px}.card h3{margin:4px 0}.card p{font-size:13px;color:var(--muted)}.icon{font-size:32px}.section{margin:22px 0}.progress{height:8px;background:#283651;border-radius:20px;overflow:hidden;margin:10px 0}.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--purple))}.gamebox{background:linear-gradient(145deg,#111b31,#0b1120);border:1px solid var(--line);border-radius:20px;padding:12px;box-shadow:0 15px 50px #0006}.gamehead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}.gamehead b{color:var(--cyan)}#game{display:block;width:min(100%,420px);height:auto;margin:auto;border:1px solid #3c5077;border-radius:12px;background:#090f20;image-rendering:pixelated;touch-action:none}.objective{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;background:#17243d;border-radius:12px;padding:10px;margin:10px 0;font-size:13px}.objective strong{color:var(--gold)}.controls{display:grid;grid-template-columns:repeat(3,64px);grid-template-rows:repeat(2,56px);gap:6px;justify-content:center;margin:14px auto 4px;direction:ltr}.pad{border:1px solid #50638c;background:linear-gradient(145deg,#25395e,#17243d);color:white;border-radius:13px;font-size:23px;box-shadow:0 4px 0 #0b1120;user-select:none}.pad:active{transform:translateY(3px);box-shadow:none;background:#35517d}.pad.up{grid-column:2;grid-row:1}.pad.left{grid-column:1;grid-row:2}.pad.down{grid-column:2;grid-row:2}.pad.right{grid-column:3;grid-row:2}.hint{font-size:12px;color:var(--muted);text-align:center}.modal{position:fixed;inset:0;background:#030611d9;z-index:10;display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modalbox{width:min(420px,100%);background:linear-gradient(145deg,#1b2b4c,#101729);border:1px solid #536a9b;border-radius:20px;padding:24px;text-align:center;box-shadow:0 20px 70px #0009}.modalbox h2{font-size:27px;margin:5px}.modalbox p{color:var(--muted)}.badge{display:inline-block;background:#152b3c;color:var(--cyan);padding:5px 12px;border-radius:30px;font-size:12px;margin:5px}.bottomnav{position:fixed;bottom:8px;left:4%;right:4%;margin:auto;width:min(500px,92%);background:#111b30ee;border:1px solid var(--line);border-radius:16px;padding:7px;display:flex;justify-content:space-around;z-index:6;backdrop-filter:blur(10px)}.bottomnav button{padding:8px 11px;font-size:12px}.small{font-size:12px;color:var(--muted)}.stage-list{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stage{background:#111a30;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}.stage.open{border-color:var(--cyan)}.stage.done{border-color:#5acb91;background:#102b2b}.stage button{margin-top:7px;padding:7px 10px;font-size:12px}.toast{min-height:24px;color:var(--gold);text-align:center;font-size:13px;margin:5px}.field{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:#0b1427;color:var(--white);font:inherit}.game-card{display:flex;flex-direction:column;gap:7px;min-height:190px}.game-card .cover{height:82px;border-radius:12px;display:grid;place-items:center;font-size:38px;background:linear-gradient(135deg,#253b64,#342452)}.game-card .meta{font-size:11px;color:var(--muted)}.game-card button{margin-top:auto}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.filters button.active{outline:2px solid var(--cyan)}.profile-avatar{width:76px;height:76px;border-radius:22px;background:linear-gradient(135deg,var(--cyan),var(--purple),var(--pink));display:grid;place-items:center;font-size:38px;color:#07101c}.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.statbox{padding:12px;background:#0d172b;border:1px solid var(--line);border-radius:12px}.statbox b{display:block;color:var(--cyan);font-size:20px}@media(max-width:650px){.game-card{min-height:170px}.statgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.hero{grid-template-columns:1fr;text-align:center}.planet{width:110px;height:110px}.grid{grid-template-columns:1fr}.topin{align-items:flex-start;flex-direction:column}.stage-list{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body>
+<header class="top"><div class="wrap topin"><div><div class="logo">NEXORA <span style="color:#ff68c4">QUEST</span></div><small class="muted">بازی ماجراجویی جهان‌های ناشناخته</small></div><div class="stats"><div class="chip">⭐ <b id="xp">۰</b></div><div class="chip">❤️ <b id="hearts">۳</b></div><div class="chip">مرحله <b id="stageNo">۱</b></div></div></div></header>
+<main class="wrap">
+<section id="home" class="screen active">
+<div class="hero"><div><div class="tag">◈ مأموریت تو از اینجا شروع می‌شود</div><h1>جهان بعدی را<br><span class="grad">فتح کن!</span></h1><p class="muted">این بار فقط مأموریت نمی‌خوانی؛ خودت وارد نقشه می‌شوی، حرکت می‌کنی، انرژی جمع می‌کنی، از ربات‌های نگهبان دوری می‌کنی و راه خروج را باز می‌کنی.</p><div class="actions"><button class="btn" onclick="openWorlds()">🎮 شروع بازی</button><button class="btn alt" onclick="show('how')">راهنمای بازی</button></div></div><div class="planet"></div></div>
+<div class="section card"><h3>🎯 هدف هر مرحله</h3><p>همه‌ی هسته‌های انرژی را جمع کن، بعد به دروازه‌ی خروج برس. اگر سه بار به نگهبان برخورد کنی، مرحله از اول شروع می‌شود. هر مرحله سخت‌تر از قبلی است!</p><div class="progress"><i id="allProgress"></i></div><small id="progressLabel" class="small">۰ از ۹ مرحله کامل شده</small></div>
+<div class="section"><h2>🌌 جهان‌ها</h2><div class="grid">
+<div class="card"><div class="icon">🏙️</div><h3>آرکادیا</h3><p>خیابان‌های نئونی، ربات‌های نگهبان و راز برج مرکزی.</p><button class="btn" onclick="selectWorld(0)">ورود به آرکادیا</button></div>
+<div class="card"><div class="icon">🪐</div><h3>نِبولا</h3><p>ایستگاه فضایی با میدان‌های انرژی و نگهبان‌های سریع.</p><button class="btn" onclick="selectWorld(1)">ورود به نِبولا</button></div>
+<div class="card"><div class="icon">❄️</div><h3>فروست</h3><p>پایگاه یخی؛ مسیرها تنگ‌تر و خطرها بیشتر می‌شوند.</p><button class="btn" onclick="selectWorld(2)">ورود به فروست</button></div>
+</div></div>
+<div class="section grid"><div class="card"><div class="icon">🎮</div><h3>معرفی بازی‌های خفن</h3><p>کتابخانه‌ی بازی‌ها را بگرد و بازی موردعلاقه‌ات را پیدا کن.</p><button class="btn" onclick="show('games')">ورود به کتابخانه</button></div><div class="card"><div class="icon">⚡</div><h3>مرکز گیمینگ</h3><p>بازی‌ها را بر اساس سبک دسته‌بندی کن.</p><button class="btn" onclick="show('gaming')">ورود به گیمینگ</button></div><div class="card"><div class="icon">👤</div><h3>پروفایل من</h3><p>نام، امتیازها، رکوردها و بازی‌های محبوبت.</p><button class="btn" onclick="show('profile')">مشاهده پروفایل</button></div></div>
+</section>
+
+<section id="riddle" class="screen">
+<button class="btn alt" onclick="show('home')">← خانه</button>
+<div class="tag">NEXORA BRAIN LAB</div><h2>🧩 اتاق چیستان</h2>
+<p class="muted">فکر کن، یکی از سه گزینه را انتخاب کن و امتیاز بگیر. چیستان‌ها به‌صورت پیوسته ساخته می‌شوند و تکراری نیستند.</p>
+<div class="card"><div class="objective"><span>🧠 حل‌شده: <strong id="riddleSolved">۰</strong></span><span>🎁 جایزه بعدی: <strong id="riddleReward">۱۰</strong></span><span>⭐ امتیاز: <strong id="riddlePoints">۰</strong></span></div><div class="progress"><i id="riddleProgress"></i></div><span class="badge" id="riddleBadge">چیستان شماره ۱</span>
+<h3 id="riddleQuestion">آن چیست که هرچه از آن برداری، بزرگ‌تر می‌شود؟</h3>
+<div id="riddleOptions" style="display:grid;gap:8px;margin-top:16px">
+<button class="btn alt" onclick="answerRiddle(0)">الف) سایه</button>
+<button class="btn alt" onclick="answerRiddle(1)">ب) گودال</button>
+<button class="btn alt" onclick="answerRiddle(2)">ج) کوه</button></div>
+<p id="riddleFeedback" class="toast">یک گزینه را انتخاب کن.</p>
+<button id="nextRiddle" class="btn" style="display:none" onclick="nextRiddle()">چیستان بعدی ←</button>
+</div><p class="small">هر چیستان را فقط یک بار می‌توانی امتیاز بگیری.</p>
+</section>
+<section id="leaderboard" class="screen">
+<button class="btn alt" onclick="show('home')">← خانه</button><h2>🏆 جدول امتیازات</h2>
+<p class="muted">رکوردهای واقعی ذخیره‌شده روی همین دستگاه.</p>
+<div class="card" id="leaderTable"></div>
+<p class="small">این جدول فعلاً محلی است و بازیکنان دستگاه‌های دیگر را نشان نمی‌دهد.</p>
+</section>
+<section id="achievements" class="screen">
+<button class="btn alt" onclick="show('home')">← خانه</button><h2>🎖️ دستاوردها</h2>
+<div class="grid" id="achievementList"></div>
+
+<div class="section"><h2>✨ بخش‌های NEXORA</h2><div class="grid">
+<div class="card"><div class="icon">🧩</div><h3>اتاق چیستان</h3><p>معماها را حل کن و امتیاز جایزه بگیر.</p><button class="btn" onclick="show('riddle')">حل چیستان</button></div>
+<div class="card"><div class="icon">🏆</div><h3>جدول امتیازات</h3><p>رکورد خودت را ببین و بهترش کن.</p><button class="btn" onclick="show('leaderboard')">دیدن جدول</button></div>
+<div class="card"><div class="icon">🎖️</div><h3>دستاوردها</h3><p>نشان‌هایی که در بازی باز کرده‌ای.</p><button class="btn" onclick="show('achievements')">دیدن نشان‌ها</button></div>
+</div></div>
+</section>
+<section id="how" class="screen"><button class="btn alt" onclick="show('home')">← خانه</button><h2>📖 چطور بازی کنی؟</h2><div class="card"><p>🕹️ با دکمه‌های جهت‌دار حرکت کن. روی رایانه می‌توانی از کلیدهای جهت‌دار یا WASD استفاده کنی.</p><p>🔷 تمام کریستال‌های انرژی آبی را جمع کن.</p><p>🤖 به ربات قرمز برخورد نکن؛ سه قلب داری.</p><p>🚪 وقتی همه‌ی کریستال‌ها را جمع کردی، دروازه‌ی خروج فعال می‌شود.</p><p>🏆 با تمام کردن مرحله، مرحله‌ی بعدی باز می‌شود و امتیاز می‌گیری.</p></div></section>
+<section id="worlds" class="screen"><button class="btn alt" onclick="show('home')">← خانه</button><h2 id="worldTitle">جهان‌ها</h2><p class="muted" id="worldDesc">یک مرحله را انتخاب کن.</p><div id="stages" class="stage-list"></div><div class="notice small">هر جهان ۳ مرحله دارد؛ در مجموع ۹ مرحله برای فتح کردن!</div></section>
+<section id="play" class="screen">
+<div class="gamehead"><button class="btn alt" onclick="show('worlds')">← خروج از مرحله</button><div><b id="playTitle">آرکادیا</b><div class="small" id="playSub">مرحله ۱</div></div></div>
+<div class="gamebox">
+<canvas id="game" width="360" height="510" aria-label="صفحه بازی"></canvas>
+<div class="objective"><span>🔷 انرژی: <strong id="crystalCount">۰/۵</strong></span><span>🚪 خروج: <strong id="exitState">قفل</strong></span><span>🤖 نگهبان: <strong id="enemyCount">۱</strong></span></div>
+<div id="toast" class="toast">همه‌ی کریستال‌ها را پیدا کن!</div>
+<div class="controls">
+<button class="pad up" data-dir="up">▲</button><button class="pad left" data-dir="left">◀</button><button class="pad down" data-dir="down">▼</button><button class="pad right" data-dir="right">▶</button>
+</div><div class="hint">با دکمه‌ها حرکت کن • روی صفحه هم می‌توانی جهت حرکت را لمس کنی</div>
+</div>
+</section>
+<section id="profile" class="screen"><button class="btn alt" onclick="show('home')">← خانه</button><h2>🏆 کارنامه‌ی کاوشگر</h2><div class="card"><div class="row">امتیاز کل <b id="profileXP">۰</b></div><div class="row">مرحله‌های تمام‌شده <b id="profileDone">۰ از ۹</b></div><div class="row">بیشترین مرحله‌ی بازشده <b id="profileUnlock">۱</b></div><div class="row">چیستان‌های حل‌شده <b id="profileRiddles">۰</b></div><div class="row">نام کاوشگر <b id="profileName">کاوشگر</b></div><button class="btn alt" onclick="resetSave()">شروع دوباره از اول</button><p class="small">پیشرفت بازی روی همین دستگاه ذخیره می‌شود.</p></div></section>
+<section id="games" class="screen">
+<button class="btn alt" onclick="show('home')">← خانه</button><div class="tag">NEXORA GAME HUB</div><h2>🎮 دنیای بازی‌ها</h2><p class="muted">بازی‌های واقعی و بدون عنوان تکراری؛ نسخه‌های جدیدتر در اولویت هستند. برای بازی‌های بدون برچسب، شمارهٔ آخرین نسخه هنوز تأیید نشده است.</p>
+<div class="card"><div class="objective"><span>🎯 بازی‌های واقعی و بدون تکرار: <strong id="gameTotal">۰</strong></span><span>❤️ علاقه‌مندی‌ها: <strong id="favoriteCount">۰</strong></span></div><input id="gameSearch" class="field" placeholder="نام بازی یا سبک را جست‌وجو کن..." oninput="renderGames()"><div class="filters" id="gameFilters"></div><div class="grid" id="gameGrid"></div><div class="actions" style="justify-content:center;margin-top:14px"><button class="btn alt" id="moreGames" onclick="showMoreGames()">نمایش بازی‌های بیشتر</button></div><p class="small" id="gamePageLabel"></p></div>
+</section>
+<section id="gaming" class="screen"><button class="btn alt" onclick="show('home')">← خانه</button><div class="tag">NEXORA GAMING ZONE</div><h2>⚡ بخش‌های گیمینگ</h2><div class="grid">
+<div class="card"><div class="icon">🏎️</div><h3>مسابقه و ماشین</h3><p>بازی‌های رانندگی، مسابقه‌ای و جهان‌باز.</p><button class="btn" onclick="filterGames('ماشین')">دیدن بازی‌ها</button></div>
+<div class="card"><div class="icon">🌍</div><h3>جهان‌باز و ماجراجویی</h3><p>کشف دنیاهای بزرگ و داستان‌های جذاب.</p><button class="btn" onclick="filterGames('جهان‌باز')">دیدن بازی‌ها</button></div>
+<div class="card"><div class="icon">⚽</div><h3>ورزشی</h3><p>فوتبال، بسکتبال و رقابت‌های ورزشی.</p><button class="btn" onclick="filterGames('ورزشی')">دیدن بازی‌ها</button></div>
+<div class="card"><div class="icon">🧠</div><h3>فکری و معمایی</h3><p>معما، استراتژی و بازی‌های ذهنی.</p><button class="btn" onclick="filterGames('فکری')">دیدن بازی‌ها</button></div>
+<div class="card"><div class="icon">🧱</div><h3>ساخت‌وساز و بقا</h3><p>بساز، کشف کن و در دنیاهای گوناگون دوام بیاور.</p><button class="btn" onclick="filterGames('بقا')">دیدن بازی‌ها</button></div>
+<div class="card"><div class="icon">🎯</div><h3>اکشن و ماجراجویی</h3><p>چالش‌های هیجان‌انگیز و مأموریت‌های داستانی.</p><button class="btn" onclick="filterGames('اکشن')">دیدن بازی‌ها</button></div>
+</div></section>
+<section id="profile" class="screen"><button class="btn alt" onclick="show('home')">← خانه</button><h2>👤 پروفایل کاوشگر</h2><div class="card"><div class="row" style="display:flex;align-items:center;gap:14px"><div class="profile-avatar">👾</div><div><h3 id="profileNameTitle">کاوشگر</h3><span class="badge">عضو NEXORA</span></div></div><label class="small" for="playerName">نام نمایشی</label><div class="actions"><input id="playerName" class="field" maxlength="20" placeholder="نام دلخواهت"><button class="btn" onclick="savePlayerName()">ذخیره نام</button></div><div class="statgrid section"><div class="statbox">⭐ امتیاز کل<b id="profileXP">۰</b></div><div class="statbox">🏆 مرحله‌های تمام‌شده<b id="profileDone">۰ از ۹</b></div><div class="statbox">🔓 مرحله‌ی بازشده<b id="profileUnlock">۱</b></div><div class="statbox">🧩 چیستان‌های حل‌شده<b id="profileRiddles">۰</b></div><div class="statbox">❤️ بازی‌های محبوب<b id="profileFavorites">۰</b></div><div class="statbox">🎖️ نشان‌ها<b id="profileBadges">۰</b></div></div><button class="btn alt" onclick="resetSave()">شروع دوباره از اول</button><p class="small">پیشرفت و نام نمایشی روی همین دستگاه ذخیره می‌شود.</p></div></section>
+</main>
+<nav class="bottomnav"><button class="btn alt" onclick="show('home')">خانه</button><button class="btn alt" onclick="openWorlds()">بازی</button><button class="btn alt" onclick="show('games')">بازی‌ها</button><button class="btn alt" onclick="show('gaming')">گیمینگ</button><button class="btn alt" onclick="show('riddle')">چیستان</button><button class="btn alt" onclick="show('profile')">پروفایل</button></nav><button class="btn alt" onclick="show('home')">خانه</button><button class="btn alt" onclick="openWorlds()">بازی</button><button class="btn alt" onclick="show('riddle')">چیستان</button><button class="btn alt" onclick="show('leaderboard')">جدول</button><button class="btn alt" onclick="show('profile')">کارنامه</button></nav>
+<div class="modal" id="modal"><div class="modalbox"><div class="badge" id="modalBadge">مرحله تمام شد</div><h2 id="modalTitle">عالی بود!</h2><p id="modalText"></p><div class="actions" style="justify-content:center"><button class="btn" id="modalMain">مرحله بعدی</button><button class="btn alt" id="modalOther">نقشه جهان‌ها</button></div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const worldNames=['آرکادیا','نِبولا','فروست'], worldIcons=['🏙️','🪐','❄️'];
+let data={xp:0,done:[],unlocked:0,riddles:[],name:'کاوشگر',riddleSeen:[],riddleCursor:0,riddleRewards:[],favorites:[]};
+try{data={...data,...JSON.parse(localStorage.getItem('nexora_quest_save')||'{}')}}catch(e){}
+data.riddles=data.riddles||[];data.riddleSeen=data.riddleSeen||[];data.riddleRewards=data.riddleRewards||[];data.favorites=data.favorites||[];data.riddleCursor=Number(data.riddleCursor)||0;
+const W=12,H=17,T=30;
+let current=0, map=[],player={x:1,y:1},crystals=[],enemies=[],hearts=3,steps=0,gameOn=false,frame=0;
+const layouts=[
+// 9 handmade wall sets, coordinates are blocked tiles
+[[[3,1],[3,2],[3,3],[6,3],[7,3],[8,3],[8,4],[4,6],[5,6],[6,6],[2,9],[3,9],[4,9],[8,8],[8,9],[8,10],[3,13],[4,13],[5,13],[9,13]],[[2,3],[3,3],[4,3],[7,2],[7,3],[7,4],[2,7],[2,8],[2,9],[5,8],[6,8],[7,8],[9,10],[9,11],[9,12],[3,13],[4,13],[5,13]],[[4,1],[4,2],[4,3],[4,4],[7,4],[8,4],[9,4],[2,7],[3,7],[4,7],[7,8],[7,9],[7,10],[2,12],[3,12],[4,12],[8,14],[9,14]]],
+[[[2,2],[3,2],[4,2],[8,2],[8,3],[8,4],[3,6],[4,6],[5,6],[6,6],[2,10],[2,11],[2,12],[7,9],[8,9],[9,9],[5,13],[6,13],[7,13]],[[2,3],[2,4],[2,5],[5,3],[6,3],[7,3],[9,6],[9,7],[9,8],[3,9],[4,9],[5,9],[6,12],[7,12],[8,12],[3,14],[4,14]],[[3,2],[4,2],[5,2],[7,3],[7,4],[7,5],[2,7],[3,7],[4,7],[8,8],[8,9],[8,10],[3,12],[4,12],[5,12],[9,14]]],
+[[[2,2],[3,2],[4,2],[6,3],[6,4],[6,5],[2,7],[3,7],[4,7],[8,7],[9,7],[10,7],[4,11],[5,11],[6,11],[8,13],[9,13]],[[3,1],[3,2],[3,3],[7,2],[8,2],[9,2],[2,6],[2,7],[2,8],[5,8],[6,8],[7,8],[9,11],[9,12],[9,13],[3,14],[4,14]],[[2,3],[3,3],[4,3],[8,3],[8,4],[8,5],[2,8],[3,8],[4,8],[6,10],[7,10],[8,10],[2,13],[3,13],[4,13],[9,14]]]
+];
+const crystalSets=[
+[[2,5],[9,2],[6,8],[1,11],[10,14]],[[1,4],[5,4],[10,6],[5,10],[10,14]],[[1,5],[9,2],[5,9],[1,14],[10,11]],
+[[1,5],[6,1],[10,5],[4,10],[10,14]],[[1,1],[5,5],[10,4],[5,11],[10,14]],[[1,5],[5,1],[10,6],[4,10],[10,14]],
+[[1,4],[9,1],[5,8],[1,12],[10,14]],[[1,1],[5,5],[10,4],[5,11],[10,14]],[[1,5],[9,1],[5,8],[1,13],[10,14]]
+];
+function idx(w,s){return w*3+s}
+function save(){localStorage.setItem('nexora_quest_save',JSON.stringify(data));renderStats()}
+function show(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');window.scrollTo(0,0);if(id==='profile')renderStats();if(id==='leaderboard')renderLeaderboard();if(id==='achievements')renderAchievements();if(id==='games')renderGames()}
+function renderStats(){$('xp').textContent=data.xp.toLocaleString('fa-IR');$('stageNo').textContent=(data.unlocked+1).toLocaleString('fa-IR');$('allProgress').style.width=(data.done.length/9*100)+'%';$('progressLabel').textContent=data.done.length.toLocaleString('fa-IR')+' از ۹ مرحله کامل شده';$('profileXP').textContent=data.xp.toLocaleString('fa-IR');$('profileDone').textContent=data.done.length+' از ۹';$('profileUnlock').textContent=(data.unlocked+1)+' از ۹';$('profileRiddles').textContent=(data.riddles||[]).length;$('profileName').textContent=data.name||'کاوشگر';$('profileNameTitle').textContent=data.name||'کاوشگر';$('playerName').value=data.name||'کاوشگر';$('profileFavorites').textContent=(data.favorites||[]).length;$('profileBadges').textContent=renderAchievementCount()}
+function openWorlds(){show('worlds');renderStages()}
+function selectWorld(w){show('worlds');$('worldTitle').textContent=worldIcons[w]+' '+worldNames[w];$('worldDesc').textContent='مرحله‌های این جهان را به ترتیب فتح کن.';renderStages(w)}
+function renderStages(w){w=w??0;let html='';for(let s=0;s<3;s++){let n=idx(w,s),open=n<=data.unlocked,done=data.done.includes(n);html+=`<div class="stage ${done?'done':open?'open':''}"><div style="font-size:25px">${done?'🏆':open?'🔓':'🔒'}</div><b>مرحله ${s+1}</b><div class="small">${done?'تمام‌شده':open?'آماده بازی':'قفل است'}</div><button class="btn ${open?'':'alt'}" ${open?'':'disabled'} onclick="startStage(${n})">${done?'بازی دوباره':open?'شروع':'قفل'}</button></div>`} $('stages').innerHTML=html}
+function startStage(n){if(n>data.unlocked)return;current=n;hearts=3;steps=0;map=Array.from({length:H},(_,y)=>Array.from({length:W},(_,x)=>(x===0||y===0||x===W-1||y===H-1)?1:0));layouts[Math.floor(n/3)][n%3].forEach(([x,y])=>map[y][x]=1);player={x:1,y:1};crystals=crystalSets[n].map(([x,y])=>({x,y,got:false}));let count=1+Math.floor(n/3)+(n%3===2?1:0);let spots=[[10,2],[6,5],[10,11],[5,14]];enemies=spots.slice(0,count).map((p,i)=>({x:p[0],y:p[1],dir:i%2?1:-1,axis:i%2?'x':'y',alive:true}));gameOn=true;$('playTitle').textContent=worldNames[Math.floor(n/3)];$('playSub').textContent='مرحله '+(n%3+1)+' • سطح سختی '+(n+1);$('toast').textContent='همه‌ی کریستال‌ها را جمع کن و به خروج برس!';$('hearts').textContent='۳';show('play');draw();updateHUD()}
+function blocked(x,y){return x<0||y<0||x>=W||y>=H||map[y][x]===1}
+function move(dx,dy){if(!gameOn)return;let nx=player.x+dx,ny=player.y+dy;if(blocked(nx,ny)){$('toast').textContent='⛔ مسیر بسته است؛ راه دیگری پیدا کن.';return}player={x:nx,y:ny};steps++;
+let c=crystals.find(a=>!a.got&&a.x===nx&&a.y===ny);if(c){c.got=true;data.xp+=5;$('toast').textContent='✨ کریستال انرژی پیدا شد! +۵ امتیاز';save()}
+moveEnemies();if(!gameOn)return;
+if(enemies.some(e=>e.alive&&e.x===player.x&&e.y===player.y)){hit();if(!gameOn)return}
+if(crystals.every(c=>c.got)&&player.x===10&&player.y===15){winStage();return}
+if(crystals.every(c=>c.got))$('toast').textContent='🚪 دروازه باز شد! به خانه‌ی خروج (پایین سمت راست) برو.';
+draw();updateHUD()}
+function moveEnemies(){enemies.forEach((e,i)=>{if(!e.alive)return;let dx=0,dy=0;if(e.axis==='x'){dx=e.dir;if(blocked(e.x+dx,e.y)){e.dir*=-1;dx=e.dir}}else{dy=e.dir;if(blocked(e.x,e.y+dy)){e.dir*=-1;dy=e.dir}}let tx=e.x+dx,ty=e.y+dy;if(tx===1&&ty===1){e.dir*=-1;return}e.x=tx;e.y=ty})}
+function hit(){hearts--;$('hearts').textContent=hearts.toLocaleString('fa-IR');if(hearts<=0){gameOn=false;draw();modal('💥 مرحله ناموفق شد','نگهبان تو را پیدا کرد!','این مرحله از اول شروع می‌شود. هنوز می‌توانی دوباره تلاش کنی.','تلاش دوباره',()=>startStage(current));}else{$('toast').textContent='⚠️ برخورد با نگهبان! یک قلب کم شد.';player={x:1,y:1};draw()}}
+function winStage(){gameOn=false;let first=!data.done.includes(current);if(first){data.done.push(current);data.xp+=50;data.unlocked=Math.max(data.unlocked,Math.min(8,current+1));save()}draw();let last=current===8;modal('🏆 مرحله با موفقیت تمام شد!',last?'تو قهرمان NEXORA شدی!':'دروازه‌ی جهان بعدی باز شد!',(first?'۵۰ امتیاز جایزه گرفتی. ':'')+(last?'هر ۹ مرحله را فتح کردی؛ افسانه شدی!':'آماده‌ای چالش بعدی را شروع کنی؟'),last?'بازی دوباره':'مرحله بعدی',()=>{if(last)openWorlds();else startStage(Math.min(8,current+1))})}
+function modal(title,text,desc,main,fn){$('modalTitle').textContent=title;$('modalBadge').textContent=text;$('modalText').textContent=desc;$('modalMain').textContent=main;$('modalMain').onclick=()=>{$('modal').classList.remove('show');fn()};$('modalOther').onclick=()=>{$('modal').classList.remove('show');openWorlds()};$('modal').classList.add('show')}
+function updateHUD(){$('crystalCount').textContent=crystals.filter(c=>c.got).length.toLocaleString('fa-IR')+'/۵';$('exitState').textContent=crystals.every(c=>c.got)?'باز':'قفل';$('enemyCount').textContent=enemies.filter(e=>e.alive).length.toLocaleString('fa-IR')}
+function draw(){let c=$('game'),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);let hue=Math.floor(current/3)===0?190:Math.floor(current/3)===1?265:205;ctx.fillStyle='#0a1122';ctx.fillRect(0,0,360,510);
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){let px=x*T,py=y*T;if(map[y][x]){ctx.fillStyle=`hsl(${hue},35%,${18+(x+y)%3*3}%)`;ctx.fillRect(px+1,py+1,T-2,T-2);ctx.strokeStyle=`hsla(${hue},90%,70%,.22)`;ctx.strokeRect(px+3,py+3,T-6,T-6)}else{ctx.fillStyle=(x+y)%2?'#0c162a':'#0e1a30';ctx.fillRect(px,py,T,T);ctx.strokeStyle='#263654';ctx.strokeRect(px,py,T,T)}}
+ctx.fillStyle=crystals.every(c=>c.got)?'#43f2be':'#6d7892';ctx.fillRect(10*T+4,15*T+4,22,22);ctx.font='20px sans-serif';ctx.textAlign='center';ctx.fillText('🚪',10*T+15,15*T+22);
+crystals.forEach(c=>{if(c.got)return;ctx.shadowColor='#5cf5e8';ctx.shadowBlur=14;ctx.fillStyle='#5cf5e8';ctx.beginPath();ctx.moveTo(c.x*T+15,c.y*T+5);ctx.lineTo(c.x*T+25,c.y*T+15);ctx.lineTo(c.x*T+15,c.y*T+25);ctx.lineTo(c.x*T+5,c.y*T+15);ctx.closePath();ctx.fill();ctx.shadowBlur=0});
+enemies.forEach(e=>{if(!e.alive)return;ctx.font='22px sans-serif';ctx.textAlign='center';ctx.fillText('🤖',e.x*T+15,e.y*T+23)});
+ctx.shadowColor='#a98bff';ctx.shadowBlur=18;ctx.fillStyle='#d5c7ff';ctx.beginPath();ctx.arc(player.x*T+15,player.y*T+15,10,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;ctx.fillStyle='#7a5cff';ctx.beginPath();ctx.arc(player.x*T+15,player.y*T+15,4,0,Math.PI*2);ctx.fill();
+ctx.fillStyle='#fff';ctx.font='10px Tahoma';ctx.textAlign='left';ctx.fillText('NEXORA • '+(current+1)+'/9',8,12)}
+document.querySelectorAll('.pad').forEach(b=>{let timer=null;const act=()=>{let d=b.dataset.dir;move(d==='left'?-1:d==='right'?1:0,d==='up'?-1:d==='down'?1:0)};b.addEventListener('pointerdown',e=>{e.preventDefault();act();timer=setInterval(act,145)});['pointerup','pointerleave','pointercancel'].forEach(ev=>b.addEventListener(ev,()=>{clearInterval(timer);timer=null}))});
+document.addEventListener('keydown',e=>{let k=e.key.toLowerCase(),d={arrowup:[0,-1],w:[0,-1],arrowdown:[0,1],s:[0,1],arrowleft:[-1,0],a:[-1,0],arrowright:[1,0],d:[1,0]}[k];if(d){e.preventDefault();move(...d)}});
+let tapPathTimer=null;
+function walkToTile(tx,ty){
+ if(!gameOn||tx<1||ty<1||tx>=W-1||ty>=H-1||blocked(tx,ty))return;
+ if(tapPathTimer){clearInterval(tapPathTimer);tapPathTimer=null}
+ const key=(x,y)=>x+','+y, start=key(player.x,player.y), goal=key(tx,ty);
+ const queue=[[player.x,player.y]], prev=new Map([[start,null]]);
+ const dirs=[[1,0],[-1,0],[0,1],[0,-1]];
+ while(queue.length){
+  const [x,y]=queue.shift(); if(key(x,y)===goal)break;
+  for(const [dx,dy] of dirs){
+   const nx=x+dx,ny=y+dy,k=key(nx,ny);
+   if(blocked(nx,ny)||prev.has(k)||enemies.some(a=>a.alive&&a.x===nx&&a.y===ny))continue;
+   prev.set(k,key(x,y));queue.push([nx,ny]);
+  }
+ }
+ if(!prev.has(goal)){ $('toast').textContent='⛔ این خانه راه ندارد؛ یک مربع دیگر را انتخاب کن.';return; }
+ let path=[],cur=goal;
+ while(cur!==start){let [x,y]=cur.split(',').map(Number);path.unshift([x,y]);cur=prev.get(cur)}
+ let i=0;
+ tapPathTimer=setInterval(()=>{
+  if(!gameOn||i>=path.length){clearInterval(tapPathTimer);tapPathTimer=null;return}
+  const [nx,ny]=path[i++];move(nx-player.x,ny-player.y);
+  if(!gameOn){clearInterval(tapPathTimer);tapPathTimer=null}
+ },125);
+}
+$('game').addEventListener('pointerdown',e=>{
+ if(!gameOn)return;
+ const r=$('game').getBoundingClientRect();
+ const tx=Math.floor((e.clientX-r.left)/r.width*W),ty=Math.floor((e.clientY-r.top)/r.height*H);
+ walkToTile(tx,ty);
+});
+
+// چیستان‌ها به‌صورت الگوریتمی و با شناسه‌ی یکتا ساخته می‌شوند؛ با جلو رفتن شماره، سؤال تازه‌ای ساخته می‌شود.
+let riddleIndex=Number(data.riddleCursor)||0,answeredThis=false,currentRiddle=null;
+const fa=n=>Number(n).toLocaleString('fa-IR');
+function makeRiddle(n){
+ const type=n%4, k=Math.floor(n/4), a=7+k*13, b=2+(k*7)%17, c=3+k*2+(k%5);
+ let q,answer,wrong1,wrong2,why;
+ if(type===0){answer=a+3*b;q=`دنباله را پیدا کن: ${a}، ${a+b}، ${a+2*b}، ${a+3*b- b}، عدد بعدی چیست؟`; // بازنویسی دنباله‌ی حسابی شفاف
+   q=`دنباله را کامل کن: ${a}، ${a+b}، ${a+2*b}، عدد بعدی چیست؟`;answer=a+3*b;why=`هر بار ${b} واحد اضافه می‌شود.`;
+ }else if(type===1){let first=a+4*b; q=`یک عدد از ${first} شروع می‌شود و هر بار ${b} تا کم می‌شود. بعد از دو بار کم‌کردن، عدد چند است؟`;answer=first-2*b;why='دو بار مقدار گفته‌شده را کم می‌کنیم.';
+ }else if(type===2){let first=2+c; q=`اگر ${first} جعبه داشته باشیم و در هر جعبه ${c} مهره باشد، روی‌هم چند مهره داریم؟`;answer=first*c;why=`تعداد جعبه‌ها را در ${c} ضرب می‌کنیم.`;
+ }else{let first=20+k*3; q=`سارا ${first} برچسب داشت. ${b} برچسب دیگر گرفت و سپس ${c} تا را هدیه داد. چند برچسب برایش ماند؟`;answer=first+b-c;why='اول برچسب‌ها را جمع می‌کنیم و بعد هدیه‌ها را کم می‌کنیم.';}
+ const offsets=[1,2,3,4,5,6,7,8,9];
+ let wrongs=[answer+(1+(n%5)),Math.max(0,answer-(2+(n%7)))];
+ if(wrongs[0]===answer||wrongs[1]===answer||wrongs[0]===wrongs[1])wrongs=[answer+11,Math.max(0,answer-13)];
+ const opts=[answer,...wrongs].sort((x,y)=>(((x*17+n*23)%97)-((y*17+n*23)%97)));
+ return {id:'generated-'+n,q,o:opts.map(String),a:opts.indexOf(answer),why};
+}
+function nextUnseenIndex(){while(data.riddleSeen.includes('generated-'+riddleIndex))riddleIndex++;data.riddleCursor=riddleIndex;}
+function renderRiddle(){
+ nextUnseenIndex();currentRiddle=makeRiddle(riddleIndex);answeredThis=false;
+ $('riddleBadge').textContent='چیستان شماره '+fa(riddleIndex+1);
+ $('riddleQuestion').textContent=currentRiddle.q;
+ $('riddleOptions').innerHTML=currentRiddle.o.map((v,i)=>`<button class="btn alt" onclick="answerRiddle(${i})">${['الف','ب','ج'][i]}) ${fa(Number(v))}</button>`).join('');
+ $('riddleFeedback').textContent='یک گزینه را انتخاب کن.';$('nextRiddle').style.display='none';updateRiddlePanel();
+}
+function updateRiddlePanel(){
+ const solved=data.riddles.length,next=((Math.floor(solved/10)+1)*10);
+ $('riddleSolved').textContent=fa(solved);$('riddleReward').textContent=fa(next-solved);
+ $('riddlePoints').textContent=fa(data.xp);$('riddleProgress').style.width=((solved%10)*10)+'%';
+}
+function answerRiddle(i){
+ if(answeredThis)return;answeredThis=true;
+ const q=currentRiddle,buttons=$('riddleOptions').querySelectorAll('button');
+ buttons.forEach((b,j)=>{b.disabled=true;if(j===q.a)b.style.borderColor='#5cf5e8';if(j===i&&j!==q.a)b.style.borderColor='#ff688e'});
+ data.riddleSeen.push(q.id);data.riddleCursor=riddleIndex+1;
+ if(i===q.a){
+  data.riddles.push(q.id);data.xp+=20;
+  const solved=data.riddles.length,milestone=Math.floor(solved/10);
+  let rewardText='';
+  if(solved%10===0&&!data.riddleRewards.includes(milestone)){data.riddleRewards.push(milestone);data.xp+=100;rewardText=' 🎁 جایزه ویژه‌ی '+fa(solved)+' چیستان: ۱۰۰ امتیاز اضافه!';}
+  $('riddleFeedback').textContent='🎉 آفرین! جواب درست بود؛ ۲۰ امتیاز گرفتی. '+q.why+rewardText;
+ }else $('riddleFeedback').textContent='این بار درست نبود. جواب صحیح: '+fa(Number(q.o[q.a]))+'. '+q.why+' این چیستان دیگر تکرار نمی‌شود.';
+ save();updateRiddlePanel();$('nextRiddle').style.display='inline-block';
+}
+function nextRiddle(){riddleIndex++;data.riddleCursor=riddleIndex;save();renderRiddle()}
+function renderLeaderboard(){
+ const name=(data.name||'کاوشگر').replace(/[<>&"]/g,'');
+ $('leaderTable').innerHTML=`<table style="width:100%;border-collapse:collapse;text-align:center"><thead><tr style="color:#5cf5e8;border-bottom:1px solid #405477"><th style="padding:10px">رتبه</th><th>کاوشگر</th><th>امتیاز</th><th>برد</th></tr></thead><tbody><tr><td style="padding:12px">🥇 ۱</td><td>${name}</td><td>${data.xp}</td><td>${data.done.length}</td></tr></tbody></table><p class="small">فعلاً فقط رکورد خودت در این دستگاه ثبت شده است.</p>`;
+}
+function renderAchievements(){
+ const items=[
+ ['🧭','اولین قدم',data.done.length>=1,'اولین مرحله را تمام کن.'],
+ ['💎','شکارچی انرژی',data.xp>=25,'۲۵ امتیاز جمع کن.'],
+ ['🧩','ذهن تیز',(data.riddles||[]).length>=1,'یک چیستان را درست حل کن.'],
+ ['🧠','استاد معما',(data.riddles||[]).length>=3,'سه چیستان را درست حل کن.'],
+ ['🚀','کاوشگر حرفه‌ای',data.done.length>=5,'پنج مرحله را تمام کن.'],
+ ['👑','قهرمان NEXORA',data.done.length>=9,'هر ۹ مرحله را فتح کن.']
+ ];
+ $('achievementList').innerHTML=items.map(a=>`<div class="card" style="opacity:${a[2]?1:.55}"><div class="icon">${a[0]}</div><h3>${a[1]} ${a[2]?'✓':'🔒'}</h3><p>${a[3]}</p><span class="badge">${a[2]?'باز شده':'هنوز قفل است'}</span></div>`).join('');
+}
+
+// کاتالوگ آفلاین بازی‌ها؛ فقط عنوان‌های واقعی و یکتا، بدون ساختن نسخه‌های تکراری.
+const knownGames=[
+['Grand Theft Auto VI','جهان‌باز','🌴','جدیدترین نسخهٔ مجموعه؛ ماجراجویی در وایس سیتی و ایالت لئونیدا'],['Red Dead Redemption 2','جهان‌باز','🤠','ماجراجویی داستانی در غرب وحشی'],['Minecraft','بقا','🧱','ساخت‌وساز، اکتشاف و بقا'],['Forza Horizon 6','ماشین','🏎️','جدیدترین نسخهٔ مجموعه؛ رانندگی در ژاپن با بیش از ۵۵۰ خودرو'],['EA SPORTS FC 27','ورزشی','⚽','جدیدترین نسخه‌ی فوتبال EA SPORTS'],['Rocket League','ورزشی','🚗','فوتبال با ماشین‌های موشکی'],['The Witcher 3: Wild Hunt','اکشن','🐺','ماجراجویی فانتزی و داستانی'],['Cyberpunk 2077','جهان‌باز','🌆','شهر آینده‌نگر و ماجراجویی'],['Hogwarts Legacy','اکشن','🪄','اکتشاف مدرسه‌ی جادوگری'],['Fall Guys','فکری','🍬','رقابت‌های سرگرم‌کننده و رنگارنگ'],['Stardew Valley','بقا','🌱','کشاورزی، دوستی و اکتشاف'],['Terraria','بقا','⛏️','ساخت‌وساز و ماجراجویی دوبعدی'],['Portal 2','فکری','🌀','معماهای خلاقانه با پورتال'],['Hades','اکشن','🔥','نبردهای سریع در دنیای اسطوره‌ای'],['Hollow Knight','اکشن','🪲','اکتشاف دنیای زیرزمینی'],['Ori and the Will of the Wisps','اکشن','🌳','ماجراجویی پلتفرمر زیبا'],['It Takes Two','ماجراجویی','🤝','ماجراجویی دونفره'],['Sea of Thieves','جهان‌باز','🏴‍☠️','ماجراجویی دزدان دریایی'],['No Man’s Sky','جهان‌باز','🪐','اکتشاف سیاره‌های بی‌شمار'],['Subnautica','بقا','🐠','بقای زیر آب'],['The Sims 4','شبیه‌سازی','🏡','ساخت خانه و زندگی مجازی'],['Euro Truck Simulator 2','ماشین','🚚','رانندگی کامیون در جاده‌ها'],['Assetto Corsa','ماشین','🏁','شبیه‌ساز رانندگی'],['Need for Speed Heat','ماشین','🚘','مسابقه خیابانی'],['Trackmania','ماشین','🏎️','مسیرهای سرعتی و رکوردزنی'],['Gran Turismo 7','ماشین','🏆','مسابقه‌ی واقع‌گرایانه'],['F1 26','ماشین','🏎️','نسخه‌ی جدید مجموعه‌ی مسابقات فرمول یک'],['Wreckfest','ماشین','💥','مسابقه و تخریب خودرو'],['Crash Bandicoot 4','ماجراجویی','🦊','ماجراجویی سکوبازی'],['Spyro Reignited Trilogy','ماجراجویی','🐉','ماجراجویی با اژدهای کوچک'],['Super Mario Odyssey','ماجراجویی','🍄','ماجراجویی رنگارنگ'],['The Legend of Zelda: Breath of the Wild','جهان‌باز','🗡️','اکتشاف دنیای بزرگ'],['The Legend of Zelda: Tears of the Kingdom','جهان‌باز','🛠️','ساخت ابزار و اکتشاف'],['Animal Crossing: New Horizons','شبیه‌سازی','🏝️','زندگی آرام در جزیره'],['Pokémon Legends: Arceus','ماجراجویی','⚡','اکتشاف و جمع‌آوری موجودات'],['Overcooked! 2','فکری','🍳','آشپزی گروهی و پرسرعت'],['Human: Fall Flat','فکری','🤸','معماهای فیزیکی بامزه'],['Among Us','فکری','🛸','بازی گروهی استنتاجی'],['Brawlhalla','اکشن','🥊','نبردهای مبارزه‌ای'],['Street Fighter 6','اکشن','🥋','مبارزه‌ی رقابتی'],['Mortal Kombat 1','اکشن','🐉','نبردهای مبارزه‌ای فانتزی'],['Tekken 8','اکشن','👊','مبارزه‌ی سه‌بعدی'],['Super Smash Bros. Ultimate','اکشن','⭐','نبرد شخصیت‌های بازی'],['Apex Legends','اکشن','🚀','تیمی و رقابتی'],['Overwatch 2','اکشن','🦸','نبرد تیمی قهرمان‌ها'],['Fortnite','اکشن','🚌','ساخت‌وساز و رقابت آنلاین'],['Valorant','اکشن','🎯','رقابت تاکتیکی تیمی'],['Counter-Strike 2','اکشن','🎯','رقابت تاکتیکی'],['Call of Duty: Warzone','اکشن','🪂','رقابت آنلاین بزرگ'],['Doom Eternal','اکشن','👹','اکشن سریع علمی‌تخیلی'],['Halo Infinite','اکشن','🪖','ماجراجویی علمی‌تخیلی'],['Gears 5','اکشن','🤖','اکشن داستانی علمی‌تخیلی'],['Resident Evil 4','ماجراجویی','🧟','ماجراجویی ترسناک و معمایی'],['Dead Space','ماجراجویی','🌌','ترس علمی‌تخیلی'],['Little Nightmares II','ماجراجویی','🎒','معما و ماجراجویی رازآلود'],['Limbo','فکری','⚫','معماهای سکوبازی'],['Inside','فکری','🌑','ماجراجویی معمایی'],['Celeste','ماجراجویی','🏔️','سکوبازی چالش‌برانگیز'],['Cuphead','اکشن','☕','نبردهای کارتونی دشوار'],['Shovel Knight','ماجراجویی','🛡️','سکوبازی کلاسیک'],['Dead Cells','اکشن','⚔️','اکشن و اکتشاف مرحله‌ای'],['Slay the Spire','فکری','🃏','استراتژی با کارت‌ها'],['Balatro','فکری','🃏','بازی کارتی و امتیازی'],['Civilization VI','فکری','🏛️','ساخت تمدن و برنامه‌ریزی'],['Age of Empires IV','فکری','🏰','استراتژی تاریخی'],['Cities: Skylines','شبیه‌سازی','🏙️','ساخت و مدیریت شهر'],['Planet Zoo','شبیه‌سازی','🦁','ساخت باغ‌وحش'],['Planet Coaster','شبیه‌سازی','🎢','ساخت شهربازی'],['Two Point Hospital','شبیه‌سازی','🏥','مدیریت بیمارستان'],['PowerWash Simulator','شبیه‌سازی','💦','شبیه‌ساز نظافت'],['Microsoft Flight Simulator','شبیه‌سازی','✈️','پرواز در جهان واقعی'],['Kerbal Space Program','شبیه‌سازی','🚀','ساخت سفینه و سفر فضایی'],['Farming Simulator 25','شبیه‌سازی','🚜','نسخه‌ی جدید مجموعه‌ی شبیه‌ساز کشاورزی'],['SnowRunner','ماشین','🚙','رانندگی آفرود دشوار'],['Dirt Rally 2.0','ماشین','🏁','رالی واقع‌گرایانه'],['Burnout Paradise Remastered','ماشین','🚗','مسابقه‌ی آرکید'],['The Crew Motorfest','ماشین','🌴','رانندگی در جزیره'],['Watch Dogs 2','جهان‌باز','💻','اکتشاف شهری و فناوری'],['Assassin’s Creed Odyssey','جهان‌باز','🏺','ماجراجویی در یونان باستان'],['Ghost of Tsushima','جهان‌باز','⛩️','ماجراجویی سامورایی'],['Horizon Zero Dawn','جهان‌باز','🦾','اکتشاف دنیای ربات‌ها'],['Horizon Forbidden West','جهان‌باز','🌄','ماجراجویی در طبیعت آینده'],['Marvel’s Spider-Man Remastered','جهان‌باز','🕸️','گشت‌وگذار در شهر'],['Batman: Arkham Knight','اکشن','🦇','ماجراجویی ابرقهرمانی'],['Psychonauts 2','ماجراجویی','🧠','ماجراجویی در ذهن‌ها'],['A Short Hike','ماجراجویی','🐦','اکتشاف جزیره‌ای کوچک'],['Firewatch','ماجراجویی','🌲','داستان رازآلود در جنگل'],['Journey','ماجراجویی','🏜️','سفر آرام و هنری'],['Abzû','ماجراجویی','🐬','اکتشاف دنیای زیر آب'],['Unpacking','فکری','📦','چیدن وسایل و کشف داستان'],['Tetris Effect: Connected','فکری','🧩','پازل کلاسیک با جلوه‌های زیبا'],['Puyo Puyo Tetris 2','فکری','🧩','رقابت پازلی'],['The Talos Principle 2','فکری','🤖','معماهای فلسفی'],['Baba Is You','فکری','🔤','معما با تغییر قوانین'],['Mini Metro','فکری','🚇','طراحی نقشه‌ی مترو'],['Dorfromantik','فکری','🌳','ساخت منظره با کاشی‌ها'],['Peggle Deluxe','فکری','🎯','بازی هدف‌گیری و امتیاز'],['Vampire Survivors','اکشن','🧛','مبارزه با موج دشمنان'],['Risk of Rain 2','اکشن','🌧️','اکشن گروهی و بقا'],['Deep Rock Galactic','اکشن','⛏️','اکتشاف غار گروهی'],['Grounded','بقا','🐜','بقا در حیاطی غول‌آسا'],['Valheim','بقا','🛶','بقا در دنیای اسطوره‌ای'],['Don’t Starve Together','بقا','🔥','بقای گروهی'],['Raft','بقا','🛟','بقا روی اقیانوس'],['The Forest','بقا','🌲','بقا و اکتشاف جنگل'],['Green Hell','بقا','🌿','بقا در جنگل بارانی'],['Palworld','بقا','🐾','ساخت پایگاه و اکتشاف'],['ARK: Survival Ascended','بقا','🦖','نسخه‌ی بازسازی‌شده و جدیدتر مجموعه‌ی ARK'],['Grand Theft Auto VI','جهان‌باز','🌴','جدیدترین ماجراجویی مجموعه در وایس سیتی'],
+['NBA 2K27','ورزشی','🏀','نسخه‌ی جدید مجموعه‌ی بسکتبال NBA 2K'],
+['Gears of War: E-Day','اکشن','🤖','عنوان تازه از مجموعه‌ی Gears of War']
+];
+const gameCategories=['همه','ماشین','جهان‌باز','ورزشی','فکری','بقا','اکشن','ماجراجویی','شبیه‌سازی'];
+const gameCatalog=knownGames.map((g,i)=>({id:i+1,title:g[0],genre:g[1],icon:g[2],desc:g[3],real:true})).filter((g,i,a)=>a.findIndex(x=>x.title===g.title)===i);
+const latestVersionLabels={
+ 'Grand Theft Auto VI':'جدیدترین نسخهٔ مجموعه',
+ 'EA SPORTS FC 27':'نسخهٔ ۲۰۲۷',
+ 'NBA 2K27':'نسخهٔ ۲۰۲۷',
+ 'Gears of War: E-Day':'عنوان تازهٔ مجموعه',
+ 'Minecraft':'نسخهٔ جاری؛ به‌روزرسانی‌های رسمی',
+  'Farming Simulator 25':'نسخهٔ جدید مجموعه',
+ 'ARK: Survival Ascended':'نسخهٔ جدیدتر مجموعه',
+ 'Forza Horizon 6':'جدیدترین نسخهٔ منتشرشدهٔ مجموعه'
+};
+let gameLimit=24,activeGameCategory='همه';
+function renderGames(){if(!$('gameGrid'))return;const q=($('gameSearch').value||'').trim().toLowerCase();$('gameFilters').innerHTML=gameCategories.map(c=>`<button class="btn alt ${activeGameCategory===c?'active':''}" onclick="setGameCategory('${c}')">${c}</button>`).join('');let list=gameCatalog.filter(g=>(activeGameCategory==='همه'||g.genre===activeGameCategory)&&(!q||(g.title+' '+g.genre+' '+g.desc).toLowerCase().includes(q)));const shown=list.slice(0,gameLimit);$('gameTotal').textContent=fa(gameCatalog.length);$('favoriteCount').textContent=fa(data.favorites.length);$('gameGrid').innerHTML=shown.length?shown.map(g=>`<div class="card game-card"><div class="cover">${g.icon}</div><b>${g.title}</b><span class="meta">${g.genre} • ${latestVersionLabels[g.title]||'نسخهٔ دقیق نیازمند بررسی'}</span><p>${g.desc}</p><button class="btn ${data.favorites.includes(g.id)?'pink':'alt'}" onclick="toggleFavorite(${g.id})">${data.favorites.includes(g.id)?'♥ ذخیره‌شده':'♡ افزودن به محبوب‌ها'}</button></div>`).join(''):'<div class="card">بازی‌ای با این جست‌وجو پیدا نشد.</div>';$('moreGames').style.display=shown.length<list.length?'inline-block':'none';$('gamePageLabel').textContent=`نمایش ${fa(shown.length)} از ${fa(list.length)} بازی واقعی؛ بدون عنوان تکراری`}
+function setGameCategory(c){activeGameCategory=c;gameLimit=24;renderGames()}
+function showMoreGames(){gameLimit+=24;renderGames()}
+function filterGames(c){activeGameCategory=c;gameLimit=24;show('games');renderGames()}
+function toggleFavorite(id){const i=data.favorites.indexOf(id);if(i>=0)data.favorites.splice(i,1);else data.favorites.push(id);save();renderGames();renderStats()}
+function savePlayerName(){const v=($('playerName').value||'').trim().slice(0,20);data.name=v||'کاوشگر';save();$('profileNameTitle').textContent=data.name}
+function renderAchievementCount(){return [data.done.length>=1,data.xp>=25,(data.riddles||[]).length>=1,(data.riddles||[]).length>=3,data.done.length>=5,data.done.length>=9].filter(Boolean).length}
+
+function resetSave(){if(confirm('همه‌ی پیشرفت‌ها پاک شود و از اول شروع کنی؟')){data={xp:0,done:[],unlocked:0,riddles:[],riddleSeen:[],riddleCursor:0,riddleRewards:[],favorites:[],name:'کاوشگر'};riddleIndex=0;save();renderRiddle();openWorlds()}}
+renderStats();renderRiddle();
+</script></body></html>
